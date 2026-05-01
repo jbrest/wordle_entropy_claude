@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# venv
+.venv/
+venv/
+
+# Per-run outputs
+runs/
+
+# Preprocessing / artifact caches
+data/.cache/
+*.npy
+*.checkpoint.json
+
+# Legacy reference codebase — kept on disk for reading, not in the repo
+legacy/
+
+# Legacy in-place caches (untracked; left from past runs)
+.gpu_h12_cache.*
+.gpu_codex_*.checkpoint.json
+.wordle3_checkpoint.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
